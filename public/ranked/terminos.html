@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Términos y condiciones · Ranked</title>
+<meta name="description" content="Cómo Ranked recoge, usa y protege tus datos personales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Semi+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --noche: #0D1C27;
+    --lima: #C6E13A;
+    --fondo: #F5F7F8;
+    --texto: #1B2730;
+    --suave: #5B6873;
+    --linea: #DDE3E7;
+    --pendiente: #FFF3B0;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--fondo); color: var(--texto);
+    font-family: 'Barlow', 'Segoe UI', Roboto, Arial, sans-serif;
+    font-size: 17px; line-height: 1.65;
+  }
+  a { color: var(--noche); text-decoration-color: var(--lima); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--noche); }
+  a:focus-visible { outline: 3px solid var(--lima); outline-offset: 2px; border-radius: 2px; }
+
+  /* Cabecera con las franjas diagonales de la app */
+  .cabecera {
+    position: relative; overflow: hidden;
+    background: var(--noche); color: #FFFFFF;
+    padding: 28px 24px 56px;
+  }
+  .cabecera::before, .cabecera::after {
+    content: ''; position: absolute; top: -60%; width: 260px; height: 260%;
+    background: rgba(255,255,255,0.045); transform: rotate(32deg);
+  }
+  .cabecera::before { left: 8%; }
+  .cabecera::after { left: 55%; background: rgba(255,255,255,0.03); }
+  .cabecera-interior { position: relative; z-index: 1; max-width: 1080px; margin: 0 auto; }
+  .marca {
+    display: inline-block; font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif;
+    font-weight: 800; font-size: 26px; letter-spacing: -0.5px; color: #FFFFFF; text-decoration: none;
+    border-bottom: 3px solid var(--lima); padding-bottom: 2px; margin-bottom: 40px;
+  }
+  h1 {
+    font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif;
+    font-weight: 800; font-size: clamp(36px, 6vw, 58px); line-height: 1.02;
+    letter-spacing: -1px; margin: 0 0 14px; max-width: 16ch;
+  }
+  .bajada { margin: 0; max-width: 60ch; color: rgba(255,255,255,0.8); font-size: 18px; }
+  .vigencia { margin: 18px 0 0; font-size: 14px; color: rgba(255,255,255,0.65); }
+
+  .contenedor { max-width: 1080px; margin: 0 auto; padding: 40px 24px 72px; }
+  .contenido { max-width: 70ch; }
+
+  h2 {
+    font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif;
+    font-weight: 700; font-size: 27px; line-height: 1.2; color: var(--noche);
+    margin: 48px 0 12px; scroll-margin-top: 24px;
+  }
+  h3 { font-size: 18px; margin: 24px 0 6px; color: var(--noche); }
+  p, ul, ol { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  li::marker { color: var(--suave); }
+  strong { color: var(--noche); }
+
+  .pendiente {
+    background: var(--pendiente); padding: 1px 5px; border-radius: 3px;
+    font-weight: 600; color: #5A4A00;
+  }
+  .aviso-pendientes {
+    border-left: 4px solid #E0B800; background: #FFFBE6;
+    padding: 12px 16px; margin: 0 0 32px; font-size: 15px; border-radius: 0 6px 6px 0;
+  }
+
+  .tabla-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: 15.5px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--linea); }
+  th { font-weight: 700; color: var(--noche); background: #EAEFF2; }
+
+  .pie {
+    border-top: 1px solid var(--linea); padding: 24px; text-align: center;
+    font-size: 14px; color: var(--suave);
+  }
+  .pie a { margin: 0 8px; }
+
+  /* Índice fijo a la izquierda en pantallas grandes */
+  .disposicion { display: grid; grid-template-columns: 1fr; gap: 32px; }
+  .indice { font-size: 15px; }
+  .indice p { font-weight: 700; color: var(--noche); margin: 0 0 8px; }
+  .indice ol { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--linea); }
+  .indice li { margin: 0; }
+  .indice a { display: block; padding: 5px 0 5px 14px; color: var(--suave); text-decoration: none; margin-left: -2px; border-left: 2px solid transparent; }
+  .indice a:hover { color: var(--noche); border-left-color: var(--lima); }
+  @media (min-width: 900px) {
+    .disposicion { grid-template-columns: 230px 1fr; gap: 56px; }
+    .indice { position: sticky; top: 24px; align-self: start; }
+  }
+</style>
+</head>
+<body>
+<header class="cabecera">
+  <div class="cabecera-interior">
+    <a class="marca" href="privacidad.html">Ranked</a>
+    <h1>Términos y condiciones</h1>
+    <p class="bajada">Las reglas para usar Ranked. Al crear una cuenta o usar la app, las aceptas.</p>
+    <p class="vigencia">Última actualización: 2 de diciembre de 2026</p>
+  </div>
+</header>
+<main class="contenedor">
+  <div class="contenido">
+<p>Ranked (la «App») es operada por <strong>GEEKY TECH S.A.C.</strong>, RUC 20608337602, Lima, Perú («GEEKY TECH»).</p>
+<h2>1. Qué es Ranked</h2>
+<p>Ranked es una herramienta para organizar partidos de frontón y otros deportes de raqueta, registrar resultados, mantener rankings y participar en ligas. GEEKY TECH no organiza los partidos entre usuarios ni es responsable de su desarrollo.</p>
+<h2>2. Requisitos y cuenta</h2>
+<ul><li>Debes tener 18 años o más.</li><li>La información que registres debe ser veraz. Eres responsable de tu cuenta y de mantener segura tu contraseña.</li><li>Puedes eliminar tu cuenta en cualquier momento desde Ajustes.</li></ul>
+<h2>3. Conducta</h2>
+<p>No puedes: acosar, insultar o discriminar a otros usuarios; publicar contenido ilegal, ofensivo o que no te pertenezca; falsear resultados o suplantar identidades; intentar acceder a cuentas ajenas o dañar el servicio. Podemos suspender o eliminar cuentas y contenido que incumplan estas reglas.</p>
+<h2>4. Actividad física y salud</h2>
+<p>El deporte conlleva riesgo de lesiones. Participas en los partidos bajo tu responsabilidad y declaras estar en condiciones físicas adecuadas. GEEKY TECH no responde por lesiones o daños ocurridos durante la práctica deportiva.</p>
+<h2>5. Ligas y pagos</h2>
+<p>Algunas ligas pueden requerir una cuota. Esa cuota se paga fuera de la App (por ejemplo, por Yape o Plin) según las indicaciones de cada liga y es validada por el administrador. La App no procesa pagos. Las ligas pueden mostrar marcas patrocinadoras.</p>
+<h2>6. Contenido que subes</h2>
+<p>Conservas la propiedad de tus fotos y mensajes, pero nos autorizas a alojarlos y mostrarlos dentro de la App para prestar el servicio.</p>
+<h2>7. Propiedad intelectual</h2>
+<p>La App, su diseño, marca y código pertenecen a GEEKY TECH. No puedes copiarlos ni usarlos fuera de lo permitido.</p>
+<h2>8. Disponibilidad y responsabilidad</h2>
+<p>Procuramos que la App funcione de forma continua, pero se ofrece «tal cual», sin garantía de disponibilidad ininterrumpida. En la medida permitida por la ley, GEEKY TECH no responde por daños indirectos derivados del uso de la App.</p>
+<h2>9. Datos personales</h2>
+<p>El tratamiento de tus datos se rige por nuestra <a href="privacidad.html">Política de privacidad</a>.</p>
+<h2>10. Cambios y ley aplicable</h2>
+<p>Podemos modificar estos términos; el uso continuado implica aceptación. Se rigen por las leyes del Perú y cualquier controversia se someterá a los tribunales de Lima.</p>
+<h2>11. Contacto</h2>
+<p><a href="mailto:operaciones.desarrollo@geeky-tech.es">operaciones.desarrollo@geeky-tech.es</a></p>
+  </div>
+</main>
+<footer class="pie">
+  <a href="privacidad.html">Política de privacidad</a>
+  <a href="eliminar-datos.html">Eliminar tu cuenta y tus datos</a>
+  <a href="terminos.html">Términos y condiciones</a>
+</footer>
+</body>
+</html>
